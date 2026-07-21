@@ -1,12 +1,8 @@
-<div align="center">
-
 # ❄️ Snowharbor
 
 **A calm harbor for practical data, cloud and automation projects.**
 
 Snowharbor is an independent engineering workspace for building maintainable data platforms, infrastructure and useful automation.
-
-</div>
 
 ## What lives here
 
@@ -38,8 +34,6 @@ Commonly used tools include:
 ## Projects
 
 Repositories are organised by purpose, with infrastructure, data products and automation kept as separate but compatible components.
-
-Public project documentation can be found in the individual repositories.
 
 ---
 
